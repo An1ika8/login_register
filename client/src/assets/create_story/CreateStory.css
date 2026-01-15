@@ -1,0 +1,62 @@
+.create-story-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.create-story-form {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    padding: 30px;
+    border-radius: 8px;
+    width: 400px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.create-story-form h2 {
+    margin-bottom: 20px;
+    text-align: center;
+    color: #4facfe;
+}
+
+.create-story-form label {
+    display: block;
+    margin: 10px 0 5px;
+    color: #333;
+}
+
+.create-story-form input,
+.create-story-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+.create-story-form textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.create-story-form .location-inputs {
+    display: flex;
+    gap: 10px;
+}
+
+.create-story-form button {
+    width: 100%;
+    padding: 10px;
+    background-color: #4facfe;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.create-story-form button:hover {
+    background-color: #3a92f3;
+}
